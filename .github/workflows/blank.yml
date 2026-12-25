@@ -5,5 +5,8 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: arunhello
-       run: echo "hello build"
+       run: |
+         echo "hello build"
+         echo "hello Arun"
+         
   
