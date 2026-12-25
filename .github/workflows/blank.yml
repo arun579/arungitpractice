@@ -8,10 +8,17 @@ jobs:
        run: |
          echo "hello build"
          echo "hello Arun"
- test:
+  test:
    runs-on: ubuntu-latest
    steps:
      - name: arunhello
        run: |
          echo "hello test"
          echo "hello Arun patel"    
+  deploy:
+   runs-on: ubuntu-latest
+   steps:
+     - name: arunhello
+       run: |
+         echo "hello deploy"
+         echo "hello Arun patel jai"   
