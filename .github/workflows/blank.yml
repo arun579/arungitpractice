@@ -8,5 +8,10 @@ jobs:
        run: |
          echo "hello build"
          echo "hello Arun"
-         
-  
+ test:
+   runs-on: ubuntu-latest
+   steps:
+     - name: arunhello
+       run: |
+         echo "hello test"
+         echo "hello Arun patel"    
